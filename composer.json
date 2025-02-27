@@ -17,6 +17,9 @@
         "walkerchiu/php-morph-image-int": "^1.0",
         "walkerchiu/php-morph-tag-int": "^1.0"
     },
+    "require-dev": {
+        "orchestra/testbench": "^5.0"
+    },
     "suggest": {
         "walkerchiu/php-site-int": "^1.0"
     },
